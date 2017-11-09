@@ -8,5 +8,5 @@ When following the Feature Branch Workflow, there is not really a requirement on
 
 One of the motivating reason that one might prefer rebasing over merging is that merging may make the working history messy because a commit is created when merging two branches.
 
-![alt text](images/intro_1.png "my tooltip")
+![alt text](images/intro_1 "my tooltip")
 **My caption**
