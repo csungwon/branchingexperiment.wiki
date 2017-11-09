@@ -8,6 +8,5 @@ When following the Feature Branch Workflow, there is not really a requirement on
 
 One of the motivating reason that one might prefer rebasing over merging is that merging may make the working history messy because a commit is created when merging two branches.
 
-![This is the figure caption][fig_id]
-
-[fig_id]: images/intro_1.png "This is where the title goes" height=45px width=120px
+![alt text](images/intro_1.png "my tooltip")
+**My caption**
