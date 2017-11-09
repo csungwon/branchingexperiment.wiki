@@ -8,7 +8,7 @@ When following the Feature Branch Workflow, there is not really a requirement on
 
 One of the motivating reason that one might prefer rebasing over merging is that merging may make the working history messy because a commit is created when merging two branches.
 
-[[images/intro_1.png | thumb | height = 500px | center ]]
+[[images/intro_1.png | width = 600px ]]
 
 So we might want to find a way to make the history clean, and possibly minimize the chance of having a merge conflict on the repo. So I would like to introduce you the **git rebase** function that may help us solve those problems.
 
