@@ -1,4 +1,4 @@
-### Git Feature Branch Workflow with Rebasing###
+### Git Feature Branch Workflow with Rebasing ###
 
 In contrast to Centralized Workflow, where each developer pushes their local `master` branch to a single central repository, Feature Branch Workflow enforce that feature development should be dedicated within a feature branch and the feature branch is merged to `master` only when the feature works properly. The main benefit of Feature Branch Workflow is that the main code is not touched while features are being developed. This means that only a working code exists in `master`, which you may want for your continuous integration environment.
 
